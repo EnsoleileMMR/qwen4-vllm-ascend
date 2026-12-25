@@ -2,6 +2,12 @@
 
 面向 Qwen4-35B-A3B FP8 的裁剪源码与单机 1P1D 对照实验。
 
+**[实验结论与部署建议](SUMMARY.md)** · [NUMA 交叉验证](numa/results.md) · [384 条 KV 拉取记录及复核方法](numa/README.md)
+
+核心源码从 **686,836 行降至 510,429 行**，减少 176,407 行（25.7%）。并发 1 下，P、D 吞吐均未见稳定提升。固定卡对和 CPU 核后，16K 和 128K 场景下裁剪版的 KV 拉取耗时降幅中位数仅为 0.17% 和 1.57%。
+
+在这台服务器上，将 D 侧发起拉取的线程从 Socket 0 移至 NPU 亲和的 Socket 1，两版首次读取耗时均下降约 **15%～17%**。这是手动绑核的专项实测，尚未单独验证 `enable_cpu_binding=true` 的实际收益。
+
 - [裁剪版源码和验证方法](source/README.md)
 - [性能报告与验证边界](REPORT.md) · [逐请求结果](evidence/PD-results.csv) · [源码差异统计](evidence/features.txt)
 - [Coordinator 与 PD 复现脚本](pd/README.md) · [测试记录](evidence/) · [原始指标差值](run/)
