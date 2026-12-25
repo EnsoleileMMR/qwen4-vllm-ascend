@@ -1,0 +1,4 @@
+da48b35a42da79cadbfa72f1f3a36a1d1989a90723083fb4447fdb2b8b923f50  qwen4-35b-a3b-runtime.tar.gz
+13f8e3bc7085912d824c811f53ef55b649706e05b9eb551c82330e11304102b2  qwen4-35b-a3b-source.tar.gz
+de713649a795d46aae65fd44bdb29df8a7e7aa5bf9966a81a2c0074edfc237ef  source/vllm_ascend/libengram_hixl.so
+a82c84e412e5c7b97522ef639715b65395cbb2c89b2eddd30aa1234431229578  source/vllm_ascend/vllm_ascend_C.cpython-312-aarch64-linux-gnu.so

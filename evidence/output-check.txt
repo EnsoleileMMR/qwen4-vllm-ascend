@@ -1,0 +1,32 @@
+The capital of France is 0 True ' Paris. The capital of France is not L' ' Paris. The capital of France is not L'
+The first three letters of the English alphabet are 0 True ' A, B, and C. The next three are D, E,' ' A, B, and C. The next three are D, E,'
+Two plus two equals 0 True ' four.\n\nYes, that is correct. In stand' ' four.\n\nYes, that is correct. In stand'
+北京是哪个国家的首都？答案是 0 True '肯定的。\n\n是的，您的陈述完全正确。**北京是中华人民共和国的首都**。' '肯定的。\n\n是的，您的陈述完全正确。**北京是中华人民共和国的首都**。'
+random2048 0 False '_（.\t\t//.\t\t//.\t\t//.\t' ':\t\t//.\t\t//.\t\t//.\t\t//'
+random16384 0 False '.‘’‘’‘’‘’‘’‘’‘’‘' '.‘’;’;’;’;’;’;’;'
+The capital of France is 1 True ' Paris. The capital of France is not L' ' Paris. The capital of France is not L'
+The first three letters of the English alphabet are 1 True ' A, B, and C. The next three are D, E,' ' A, B, and C. The next three are D, E,'
+Two plus two equals 1 True ' four.\n\nYes, that is correct. In stand' ' four.\n\nYes, that is correct. In stand'
+北京是哪个国家的首都？答案是 1 True '肯定的。\n\n是的，您的陈述完全正确。**北京是中华人民共和国的首都**。' '肯定的。\n\n是的，您的陈述完全正确。**北京是中华人民共和国的首都**。'
+random2048 1 False '_（.\t\t//.\t\t//.\t\t//.\t' ':\t\t//.\t\t//.\t\t//.\t\t//'
+random16384 1 False '.‘’‘’‘’‘’‘’‘’‘’‘' '.‘’;’;’;’;’;’;’;'
+token ids vs original controlb
+[0, 0] True True [11751, 13, 561, 6511, 314, 9338, 369, 524] [11751, 13, 561, 6511, 314, 9338, 369, 524]
+[0, 1] True True [2943, 13, 271, 9175, 11, 421, 369, 4252] [2943, 13, 271, 9175, 11, 421, 369, 4252]
+[0, 2] False False [62, 9616, 13, 197, 197, 320, 13, 197] [25, 197, 197, 320, 13, 197, 197, 320]
+[1, 0] True True [11751, 13, 561, 6511, 314, 9338, 369, 524] [11751, 13, 561, 6511, 314, 9338, 369, 524]
+[1, 1] True True [2943, 13, 271, 4639, 369, 4252, 13, 733] [2943, 13, 271, 4639, 369, 4252, 13, 733]
+[1, 2] False False [25, 197, 197, 320, 13, 197, 197, 320] [62, 16, 15, 15, 15, 15, 15, 15]
+[2, 0] True True [11751, 13, 561, 6511, 314, 9338, 369, 524] [11751, 13, 561, 6511, 314, 9338, 369, 524]
+[2, 1] True True [2943, 13, 271, 4639, 369, 4252, 13, 733] [2943, 13, 271, 4639, 369, 4252, 13, 733]
+[2, 2] True True [25, 197, 197, 320, 197, 197, 320, 197] [25, 197, 197, 320, 197, 197, 320, 197]
+token ids vs original sameqa
+[0, 0] True True [11751, 13, 561, 6511, 314, 9338, 369, 524] [11751, 13, 561, 6511, 314, 9338, 369, 524]
+[0, 1] True True [2943, 13, 271, 9175, 11, 421, 369, 4252] [2943, 13, 271, 9175, 11, 421, 369, 4252]
+[0, 2] False False [62, 9616, 13, 197, 197, 320, 13, 197] [25, 197, 197, 320, 13, 1712, 25, 197]
+[1, 0] True True [11751, 13, 561, 6511, 314, 9338, 369, 524] [11751, 13, 561, 6511, 314, 9338, 369, 524]
+[1, 1] True True [2943, 13, 271, 4639, 369, 4252, 13, 733] [2943, 13, 271, 4639, 369, 4252, 13, 733]
+[1, 2] True False [25, 197, 197, 320, 13, 197, 197, 320] [25, 197, 197, 320, 13, 197, 197, 320]
+[2, 0] True True [11751, 13, 561, 6511, 314, 9338, 369, 524] [11751, 13, 561, 6511, 314, 9338, 369, 524]
+[2, 1] True True [2943, 13, 271, 4639, 369, 4252, 13, 733] [2943, 13, 271, 4639, 369, 4252, 13, 733]
+[2, 2] True True [25, 197, 197, 320, 197, 197, 320, 197] [25, 197, 197, 320, 197, 197, 320, 197]
